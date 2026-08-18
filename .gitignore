@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Downloaded market data cache (auto-fetched via yfinance)
+data_cache/
+
+# Temporary generated equation / preview caches (auto-recreated by build scripts)
+_math_cache/
+_docx_eq_cache/
+outputs/deliverables/_math_cache/
+outputs/deliverables/_docx_eq_cache/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
