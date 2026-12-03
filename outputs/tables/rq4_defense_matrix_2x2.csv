@@ -1,0 +1,5 @@
+quadrant,defense,fpr_overall,fpr_type_a,fpr_type_b_grid,fpr_type_b_scalpers,fpr_type_b_ml_high_turn,fpr_type_b_ml_low_turn,fpr_type_b_ml_all,tpr_type_c,tpr_reg_ml,overfitting_reduction_pct,precision,f1_score,balanced_accuracy,false_positives,true_positives
+D1,Naive + Historical Only,0.8653846153846154,0.65,1.0,1.0,1.0,1.0,1.0,0.85,1.0,0.0,0.27419354838709675,0.4146341463414634,0.4923076923076923,45,17
+D2,Naive + Generative Synthetic,0.3076923076923077,0.05,0.8666666666666667,0.4,0.0,0.0,0.0,0.85,1.0,64.44444444444444,0.5151515151515151,0.6415094339622641,0.7711538461538461,16,17
+D3,Full Fidelity + Historical Only,0.057692307692307696,0.0,0.0,0.0,0.0,1.0,0.25,0.65,1.0,93.33333333333333,0.8125,0.7222222222222223,0.7961538461538462,3,13
+D4,Full Fidelity + Generative Synthetic,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.65,1.0,100.0,1.0,0.787878787878788,0.825,0,13

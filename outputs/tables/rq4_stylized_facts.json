@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Historical IS (Base)",
+    "n_paths": 1,
+    "mean_ret_bps": -0.34032298842589226,
+    "vol_bps": 34.6922235605643,
+    "kurtosis": 4.48058496812686,
+    "vol_cluster_acf1": 0.10010077524839169,
+    "vol_cluster_acf5": 0.024119544485327816,
+    "ks_distance": 0.0,
+    "mean_spread_bps": 5.222370297913502,
+    "train_seconds": 0.0
+  },
+  {
+    "source": "PyTorch TimeSeriesVAE",
+    "n_paths": 30,
+    "mean_ret_bps": -0.3393708825342774,
+    "vol_bps": 34.69222356056432,
+    "kurtosis": 5.651383151375453,
+    "vol_cluster_acf1": 0.049689347124298545,
+    "vol_cluster_acf5": 0.04089341024881309,
+    "ks_distance": 0.028134556574923565,
+    "mean_spread_bps": 4.8186821294704965,
+    "train_seconds": 20.03
+  },
+  {
+    "source": "Politis-Romano Block Bootstrap",
+    "n_paths": 30,
+    "mean_ret_bps": 0.15198773149544245,
+    "vol_bps": 34.6922235605643,
+    "kurtosis": 4.293471702427402,
+    "vol_cluster_acf1": 0.079977876864612,
+    "vol_cluster_acf5": 0.012463505409916465,
+    "ks_distance": 0.03900472616068948,
+    "mean_spread_bps": 5.2424674853740365,
+    "train_seconds": 0.0
+  }
+]

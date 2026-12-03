@@ -1,0 +1,14 @@
+{
+  "is_end": 1200,
+  "rep_b_name": "TypeB_Grid_04",
+  "rep_b_subtype": "grid_ema_rsi",
+  "rep_c_name": "TypeC_Latent_02",
+  "rep_c_subtype": "latent_reversion",
+  "stages": [
+    "None (Naive)",
+    "+L",
+    "+L+F",
+    "+L+F+M",
+    "+L+F+M+A (Full)"
+  ]
+}

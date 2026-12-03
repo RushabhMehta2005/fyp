@@ -1,0 +1,54 @@
+[
+  {
+    "engine": "Vectorized Naive",
+    "pops_score": 32.03162083264835,
+    "pops_v1": 32.03162083264835,
+    "type_c_gate": 1.0,
+    "type_b_rejection": 2.5,
+    "type_a_suppression": 25.276018861769124,
+    "type_c_preservation": 100.0,
+    "rank_correlation_score": 5.507085301472629,
+    "spearman_rho": -0.18116143373159213,
+    "type_b_is_mean": 2.2122802998054913,
+    "type_c_oos_mean": 2.6286567531973857
+  },
+  {
+    "engine": "Mid-Fidelity (F+L)",
+    "pops_score": 89.01118424622794,
+    "pops_v1": 91.88475639529277,
+    "type_c_gate": 0.9687263452416136,
+    "type_b_rejection": 92.5,
+    "type_a_suppression": 100.0,
+    "type_c_preservation": 95.12466047975401,
+    "rank_correlation_score": 78.64295637677134,
+    "spearman_rho": 0.7330369547096417,
+    "type_b_is_mean": -3.335276249695196,
+    "type_c_oos_mean": 2.3438657719968363
+  },
+  {
+    "engine": "Full-Fidelity (A+F+L+M)",
+    "pops_score": 89.82702330688183,
+    "pops_v1": 95.12734032891838,
+    "type_c_gate": 0.9442818751821522,
+    "type_b_rejection": 100.0,
+    "type_a_suppression": 100.0,
+    "type_c_preservation": 91.35681894279209,
+    "rank_correlation_score": 86.4406779661017,
+    "spearman_rho": 0.8305084745762714,
+    "type_b_is_mean": -5.722840628007799,
+    "type_c_oos_mean": 2.123768836416557
+  },
+  {
+    "engine": "Degenerate Extreme-Fee (150bps)",
+    "pops_score": 11.152506251736595,
+    "pops_v1": 74.35004167824397,
+    "type_c_gate": 0.15,
+    "type_b_rejection": 100.0,
+    "type_a_suppression": 100.0,
+    "type_c_preservation": 0.0,
+    "rank_correlation_score": 96.7502083912198,
+    "spearman_rho": 0.9593776048902476,
+    "type_b_is_mean": -18.67947603978348,
+    "type_c_oos_mean": -4.532869887546488
+  }
+]

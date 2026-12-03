@@ -1,0 +1,54 @@
+[
+  {
+    "feature_code": "A",
+    "feature_name": "Adverse Selection (A)",
+    "shapley_type_b_drop": 2.8504176600167397,
+    "shapley_type_b_pct": 35.92154027578556,
+    "shapley_scalper_drop": 6.788272898483967,
+    "shapley_scalper_pct": 47.99636511641362,
+    "shapley_pops_gain": 16.856866128690445,
+    "shapley_pops_pct": 29.16644820702758,
+    "shapley_pbo_reduction": 0.13041125541125542,
+    "solo_type_b_drop": 4.499843480480045,
+    "solo_pops_gain": 51.40365154303637
+  },
+  {
+    "feature_code": "F",
+    "feature_name": "Fill Probability (F)",
+    "shapley_type_b_drop": 2.408215145375606,
+    "shapley_type_b_pct": 30.34881468453243,
+    "shapley_scalper_drop": 2.2950106188992296,
+    "shapley_scalper_pct": 16.22683254754449,
+    "shapley_pops_gain": 20.523192794821586,
+    "shapley_pops_pct": 35.51007851181813,
+    "shapley_pbo_reduction": 0.1433982683982684,
+    "solo_type_b_drop": 4.251602619227192,
+    "solo_pops_gain": 57.04305348041235
+  },
+  {
+    "feature_code": "L",
+    "feature_name": "Latency Injection (L)",
+    "shapley_type_b_drop": 1.85568223788176,
+    "shapley_type_b_pct": 23.385683151688742,
+    "shapley_scalper_drop": 4.208409451003756,
+    "shapley_scalper_pct": 29.755485613262888,
+    "shapley_pops_gain": 12.83752583147913,
+    "shapley_pops_pct": 22.212019091315085,
+    "shapley_pbo_reduction": 0.10714285714285714,
+    "solo_type_b_drop": 3.3617932172113028,
+    "solo_pops_gain": 41.55262214236401
+  },
+  {
+    "feature_code": "M",
+    "feature_name": "Market Impact (M)",
+    "shapley_type_b_drop": 0.8208058845391853,
+    "shapley_type_b_pct": 10.343961887993277,
+    "shapley_scalper_drop": 0.8516132632812854,
+    "shapley_scalper_pct": 6.02131672277901,
+    "shapley_pops_gain": 7.577817719242315,
+    "shapley_pops_pct": 13.111454189839202,
+    "shapley_pbo_reduction": 0.07467532467532466,
+    "solo_type_b_drop": 1.2552065511596198,
+    "solo_pops_gain": 22.827437806766213
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "group": "Type A (Random)",
+    "method": "CPCV (Purged+Embargoed)",
+    "n_splits": 924,
+    "pbo": 0.6287878787878788,
+    "mean_is_winner_sharpe": 2.6102965762620816,
+    "mean_oos_winner_sharpe": 0.0746451475249779,
+    "mean_is_oos_gap": 2.535651428737104,
+    "std_oos_winner_sharpe": 0.9170013181315434,
+    "prob_oos_loss": 0.4145021645021645
+  },
+  {
+    "group": "Type A (Random)",
+    "method": "Walk-Forward (WFV)",
+    "n_splits": 6,
+    "pbo": 0.3333333333333333,
+    "mean_is_winner_sharpe": 3.441560399574724,
+    "mean_oos_winner_sharpe": 1.4646406369902933,
+    "mean_is_oos_gap": 1.9769197625844306,
+    "std_oos_winner_sharpe": 3.0801735429888177,
+    "prob_oos_loss": 0.3333333333333333
+  },
+  {
+    "group": "Type B (All Overfit)",
+    "method": "CPCV (Purged+Embargoed)",
+    "n_splits": 924,
+    "pbo": 0.4880952380952381,
+    "mean_is_winner_sharpe": 2.8096701618971456,
+    "mean_oos_winner_sharpe": 1.3769230166006519,
+    "mean_is_oos_gap": 1.432747145296494,
+    "std_oos_winner_sharpe": 0.8089170380227771,
+    "prob_oos_loss": 0.05411255411255411
+  },
+  {
+    "group": "Type B (All Overfit)",
+    "method": "Walk-Forward (WFV)",
+    "n_splits": 6,
+    "pbo": 0.6666666666666666,
+    "mean_is_winner_sharpe": 3.3838290852903015,
+    "mean_oos_winner_sharpe": 0.6648046207513582,
+    "mean_is_oos_gap": 2.719024464538943,
+    "std_oos_winner_sharpe": 2.473705698713302,
+    "prob_oos_loss": 0.5
+  },
+  {
+    "group": "Type B (Grid-Mined)",
+    "method": "CPCV (Purged+Embargoed)",
+    "n_splits": 924,
+    "pbo": 0.7521645021645021,
+    "mean_is_winner_sharpe": 2.2199373947918626,
+    "mean_oos_winner_sharpe": 1.0032576555964894,
+    "mean_is_oos_gap": 1.2166797391953736,
+    "std_oos_winner_sharpe": 0.7025531336171194,
+    "prob_oos_loss": 0.07683982683982683
+  },
+  {
+    "group": "Type B (Grid-Mined)",
+    "method": "Walk-Forward (WFV)",
+    "n_splits": 6,
+    "pbo": 0.3333333333333333,
+    "mean_is_winner_sharpe": 2.773985636766746,
+    "mean_oos_winner_sharpe": 1.191954637496527,
+    "mean_is_oos_gap": 1.582030999270219,
+    "std_oos_winner_sharpe": 3.2247296850854377,
+    "prob_oos_loss": 0.5
+  },
+  {
+    "group": "Type C (Robust)",
+    "method": "CPCV (Purged+Embargoed)",
+    "n_splits": 924,
+    "pbo": 0.3474025974025974,
+    "mean_is_winner_sharpe": 3.1131575153074578,
+    "mean_oos_winner_sharpe": 1.9849582485933202,
+    "mean_is_oos_gap": 1.128199266714138,
+    "std_oos_winner_sharpe": 0.8794528838133282,
+    "prob_oos_loss": 0.01948051948051948
+  },
+  {
+    "group": "Type C (Robust)",
+    "method": "Walk-Forward (WFV)",
+    "n_splits": 6,
+    "pbo": 0.5,
+    "mean_is_winner_sharpe": 3.198427235323967,
+    "mean_oos_winner_sharpe": 2.4249094278134455,
+    "mean_is_oos_gap": 0.7735178075105217,
+    "std_oos_winner_sharpe": 1.3685746597561848,
+    "prob_oos_loss": 0.0
+  },
+  {
+    "group": "All 60 Strategies",
+    "method": "CPCV (Purged+Embargoed)",
+    "n_splits": 924,
+    "pbo": 0.4512987012987013,
+    "mean_is_winner_sharpe": 3.442271141100321,
+    "mean_oos_winner_sharpe": 1.2222794168176132,
+    "mean_is_oos_gap": 2.219991724282708,
+    "std_oos_winner_sharpe": 0.8869055837258951,
+    "prob_oos_loss": 0.09956709956709957
+  },
+  {
+    "group": "All 60 Strategies",
+    "method": "Walk-Forward (WFV)",
+    "n_splits": 6,
+    "pbo": 0.5,
+    "mean_is_winner_sharpe": 4.073450693194759,
+    "mean_oos_winner_sharpe": 0.3215502934375751,
+    "mean_is_oos_gap": 3.751900399757183,
+    "std_oos_winner_sharpe": 2.5362988444643375,
+    "prob_oos_loss": 0.3333333333333333
+  }
+]
